@@ -1,0 +1,15 @@
+[package]
+name = "plugin-textdraw-streamer"
+version = "0.1.0"
+edition = "2021"
+description = "Plugin textdraw-streamer ditulis ulang Rust di ABI plugin Fase 8 (plugin ke-51)"
+license = "Apache-2.0"
+[lib]
+name = "plugin_textdraw_streamer"
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+samp-plugin-sdk = { path = "../samp-plugin-sdk" }
+
+[features]
+default = []  # cdylib mandiri: cargo build -p <crate> --features export (default on = duplicate symbol saat static-link banyak plugin)
+export = []

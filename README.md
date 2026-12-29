@@ -1,3 +1,24 @@
+# textdraw-streamer — Rust port (plugin ke-51)
+
+> **Rust rewrite** untuk [samp-rust](https://github.com/EvilNathan/samp-rust)
+> (plugin ABI v1, minor 2 event pemain), ditulis ulang dari API
+> `textdraw-streamer.inc` upstream. Kode Rust di [`rust/`](rust/):
+> 94 native Dynamic* v2.0.4 + 44 native API lama v1.6.2
+> (PText*/YSF, hook ALS CreatePlayerTextDraw), 6 forward,
+> materialisasi saat Show / hancur saat Hide terakhir sehingga
+> limit 2048 global / 256 per-pemain terpecah, 4 test.
+> Ledger QA + bagian BELUM TERBUKTI:
+> `rust/crates/plugin-textdraw-streamer/QA-LEDGER.md`.
+>
+> Credits: plugin asli oleh Burak (Nexor),
+> [nexquery/samp-textdraw-streamer](https://github.com/nexquery/samp-textdraw-streamer).
+> Licence: Apache-2.0 (lihat LICENSE di repo ini), berlaku juga
+> untuk rewrite Rust ini. Bagian dari
+> [awesome-samp-rust-plugins](https://github.com/EvilNathan/awesome-samp-rust-plugins),
+> topic `samp-rust-plugin`. README asli di bawah.
+
+---
+
 ## [SA:MP / Open.MP] Textdraw Streamer
 [![GitHub Release](https://img.shields.io/github/release/nexquery/samp-textdraw-streamer.svg)](https://github.com/nexquery/samp-textdraw-streamer/releases/latest) [![Download](https://img.shields.io/github/downloads/nexquery/samp-textdraw-streamer/total?color=blue)](https://github.com/nexquery/samp-textdraw-streamer/releases/latest) [![License](https://img.shields.io/github/license/nexquery/samp-textdraw-streamer?color=blue)](https://github.com/nexquery/samp-textdraw-streamer)
 
